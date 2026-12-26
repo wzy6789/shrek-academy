@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1b20"><meta name="description" content="从西门站到黄金树下，驾驶自由相机飞越史莱克城，或切换人物视角，沿青砖街走入学院。独立三维建筑习作。">
+<title>史莱克城 · 从西门到黄金树下</title>
+<link rel="icon" href="./crest.svg" type="image/svg+xml"><link rel="stylesheet" href="./city.css">
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="i-drone" viewBox="0 0 24 24"><path d="M7 7l4 4m2 2 4 4M17 7l-4 4m-2 2-4 4"/><circle cx="12" cy="12" r="2.1"/><circle cx="5" cy="5" r="3.5"/><circle cx="19" cy="5" r="3.5"/><circle cx="5" cy="19" r="3.5"/><circle cx="19" cy="19" r="3.5"/></symbol>
+<symbol id="i-first" viewBox="0 0 24 24"><path d="M1.8 12Q12-2.2 22.2 12Q12 26.2 1.8 12Z"/><circle cx="12" cy="12" r="3.6"/></symbol>
+<symbol id="i-third" viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="4"/><path d="M4.6 21V18C4.6 11.5 19.4 11.5 19.4 18v3ZM2 6V2h4m12 0h4v4"/></symbol>
+<symbol id="i-film" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="15" rx="2.3"/><path d="M10 9l5 3.5L10 16z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.3 2.3m11.4 11.4L20 20M4 20l2.3-2.3M17.7 6.3L20 4"/></symbol>
+<symbol id="i-full" viewBox="0 0 24 24"><path d="M3 9V3h6M3 15v6h6M15 3h6v6m0 6v6h-6"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><path d="M8.8 9a3.2 3.2 0 1 1 5.4 2.4Q12 13 12 14.1m0 3v.1"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11V4m0 7h7m-7 0a8.4 8.4 0 1 1 1.6 6"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2L1 8l11 6 11-6ZM2 12.5l10 5.5 10-5.5M2 17l10 5 10-5"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M2.2 5.6l6.6-3.2 6.5 3.2L22 2.4v16l-6.7 3.2-6.5-3.2-6.6 3.2ZM8.8 2.4v16m6.5-12.8v16"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19L19 5"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="m8 4 8 8-8 8"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M19.8 10.3C19.8 15 12 22 12 22S4.2 15 4.2 10.3a7.8 7.8 0 1 1 15.6 0"/><circle cx="12" cy="10" r="2.65"/></symbol>
+</defs></svg>
+<main id="stage">
+ <canvas id="world" aria-label="实时三维城市，拖动观察，W A S D 移动" tabindex="0"></canvas>
+ <div class="grade"></div>
+ <div id="intro"><div class="startup"><img alt="" src="./crest.svg"><h1>史莱克城</h1><div class="caps">SHREK CITY</div>
+  <div class="line"><i id="bar"></i></div><p id="loading">正在连接西门站</p><button hidden id="retry">重新载入</button></div></div>
+ <div id="hud" hidden>
+  <header><div class="identity"><img alt="" src="./crest.svg"><div>史莱克城<small>SHREK CITY</small></div></div>
+    <nav id="modes" aria-label="视角">
+     <button data-mode="drone" title="自由飞行 · 1"><svg><use href="#i-drone"/></svg>无人机</button>
+     <button data-mode="first" title="步行 · 2"><svg><use href="#i-first"/></svg>第一人称</button>
+     <button data-mode="third" title="跟随 · 3"><svg><use href="#i-third"/></svg>第三人称</button>
+     <button data-mode="film" title="沿入城路线观景 · 4"><svg><use href="#i-film"/></svg>电影</button>
+    </nav>
+    <div class="top-actions"><button id="places" aria-label="打开地标导航"><svg><use href="#i-map"/></svg><span>地标导航</span></button></div>
+  </header>
+  <div id="status"></div><div id="gpu" hidden></div>
+  <aside class="tools">
+    <button id="lighting" title="光线与天气" aria-label="光线与天气"><svg><use href="#i-sun"/></svg></button>
+    <button id="setup" title="画质与人物" aria-label="画质与人物"><svg><use href="#i-layers"/></svg></button>
+    <button id="reset" title="返回起点 · R" aria-label="返回起点"><svg><use href="#i-home"/></svg></button>
+    <button id="guide" title="操作说明 · ?" aria-label="操作说明"><svg><use href="#i-help"/></svg></button>
+    <button id="full" title="切换全屏 · F" aria-label="切换全屏"><svg><use href="#i-full"/></svg></button>
+  </aside>
+  <div id="toast" role="status"></div>
+  <button id="action" hidden></button>
+  <div class="hint" id="hint"></div>
+  <footer>
+   <div class="location"><div class="district"><span class="dot"></span><span id="zone"></span></div>
+    <div class="placeLine"><button id="back" title="上一站" aria-label="上一站"><svg><use href="#i-arrow"/></svg></button>
+     <h2 id="place">西门</h2>
+     <button id="next" title="下一站" aria-label="下一站"><svg><use href="#i-arrow"/></svg></button>
+    </div>
+    <div id="caption"></div>
+   </div>
+   <div id="keyhelp"><div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动</div><div id="lift"><kbd>Q</kbd><kbd>E</kbd> 升降</div><div><kbd>Shift</kbd> 加速</div><div>拖动环视</div></div>
+   <div class="readout"><div class="nums"><span id="metaA"></span><span id="metaB"></span></div>
+   <div id="compass"><span>N</span><div id="needle"><i></i></div></div></div>
+  </footer>
+  <div id="touch"><div id="stick"><i></i></div><div id="vertical"><button data-press="KeyE" aria-label="上升">↑</button><button data-press="KeyQ" aria-label="下降">↓</button></div></div>
+ </div>
+ <div id="recover" hidden>显示控制栏</div>
+ <div id="shade" hidden></div>
+ <section id="panel" hidden aria-label="漫游选项"><div class="panelTitle"><h2 id="panelTitle">地标导航</h2><button id="close" aria-label="关闭"><svg><use href="#i-x"/></svg></button></div><div id="body"></div></section>
+</main>
+<script src="./app.js" defer></script></body></html>

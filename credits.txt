@@ -1,0 +1,64 @@
+史莱克城 · 三维建筑漫游
+个人非官方场景习作，建筑、景观和镜头包含原创设计。世界观及地名参考唐家三少《斗罗大陆第三部 龙王传说》。与原著、动画及游戏的官方运营无关。
+
+材质与天空
+Poly Haven  ·  CC0
+https://polyhaven.com/license
+
+day.hdr   https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky
+blue.hdr   https://polyhaven.com/a/qwantani_moonrise_puresky
+concrete_floor_03.jpg   https://polyhaven.com/a/concrete_floor_03
+clean_asphalt.jpg   https://polyhaven.com/a/clean_asphalt
+leafy_grass.jpg   https://polyhaven.com/a/leafy_grass
+jolcham_oak_bark_01.jpg   https://polyhaven.com/a/jolcham_oak_bark_01
+rosewood_veneer_02.jpg   https://polyhaven.com/a/rosewood_veneer_02
+cobblestone_floor_05.jpg   https://polyhaven.com/a/cobblestone_floor_05
+stone_wall_03.jpg   https://polyhaven.com/a/stone_wall_03
+sky.hdr   https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky
+
+three/LICENSE
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+meshoptimizer/LICENSE.md
+MIT License
+
+Copyright (c) 2016-2026 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
