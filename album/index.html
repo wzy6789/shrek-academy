@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09181c"><title>史莱克城 · 建筑影册</title>
+<link rel="icon" href="../crest.svg"><link rel="preload" href="C07.webp" as="image">
+<style>
+*{box-sizing:border-box}html{background:#081519;color:#f0eee6;--gold:#efd39e;--muted:#99b1b5;--edge:#294046;--serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;font:14px/1.65 "Microsoft YaHei UI","PingFang SC",sans-serif;color-scheme:dark}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 0%,#173238,transparent 59%)}button,a{border:none;background:none;color:inherit;font:inherit;padding:0;cursor:pointer;text-decoration:none;touch-action:manipulation}button:hover,a:hover{color:var(--gold)}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}h1,h2,p,figure{margin:0}button,header,.brand,nav,.row,.title,.more,footer{display:flex;align-items:center}header,.row,footer{justify-content:space-between}main{width:min(94vw,153vh,1840px);padding:0 0 16px;margin:auto}header{gap:1rem;padding:18px 0;color:#dfebec}.brand{gap:13px}.brand img{width:38px;height:38px}h1,h2{font:600 23px/1.25 var(--serif);letter-spacing:.09em}h1 span{color:var(--gold);font-weight:400}.home{display:flex;align-items:center;gap:10px;font-size:13px;border:1px solid #a5bdbe50;padding:7px 14px;border-radius:99px;background:#14282b9e}.home svg{width:17px;stroke:currentColor;fill:none;stroke-width:1.6}nav{border-top:1px solid var(--edge);gap:clamp(12px,2.4vw,45px);margin-bottom:14px}nav button{position:relative;padding:11px 1px 8px;color:#b6c8c9;letter-spacing:.08em}nav button[aria-pressed=true]{color:var(--gold)}nav button[aria-pressed=true]:after{content:"";height:2px;position:absolute;left:0;right:0;bottom:0;background:var(--gold)}.note{margin-left:auto;color:var(--muted);font-size:12px;letter-spacing:.08em}
+figure{position:relative;display:grid;place-items:center;isolation:isolate;border-radius:4px;background:#060f12;box-shadow:0 16px 64px #02090950;overflow:hidden;aspect-ratio:2;width:100%;max-height:65vh}#hero{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;touch-action:pan-y pinch-zoom;cursor:zoom-in;-webkit-user-drag:none;user-select:none}
+figure:fullscreen{height:100vh;max-height:100vh;background:#03090a}figure:fullscreen #hero{cursor:zoom-out}
+.arr,.zoom{position:absolute;background:#07141669;color:white;border:1px solid #ffffff60;backdrop-filter:blur(8px);border-radius:50%;width:41px;height:41px;display:grid;place-items:center;transition:background .2s}.arr:hover,.zoom:hover{background:#061216ca}#prev{left:17px}#next{right:17px}.arr svg,.zoom svg{stroke:currentColor;stroke-width:1.6;fill:none;width:20px;height:20px}.zoom{right:12px;bottom:12px;width:31px;height:31px;border-radius:4px}.zoom svg{width:17px}
+.row{gap:20px;padding:17px 0 16px}.title{gap:15px;flex-wrap:wrap}.count{font:italic 16px/1.3 Georgia,serif;color:var(--gold);letter-spacing:.03em}.count small{color:var(--muted);font-size:13px}h2{font-size:23px;letter-spacing:.12em;color:#f7ecd9}#caption{color:#bfcecd;font-size:14px}.more{gap:15px;font-size:12px;color:var(--muted);white-space:nowrap}.more a{color:var(--gold)}#code{font-family:Consolas,monospace;border-right:1px solid var(--edge);padding-right:15px}
+#rail{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,1vw,16px)}.tile{isolation:isolate;position:relative;overflow:hidden;width:100%;border-radius:3px;aspect-ratio:3.35;background:#0c2025;opacity:.76}.tile img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}.tile span{position:absolute;inset:auto 0 0;text-align:left;background:linear-gradient(transparent,#020e11eb);padding:22px 12px 7px;font-size:13px;letter-spacing:.08em}.tile[aria-current=true]{outline:1.5px solid var(--gold);outline-offset:2px;opacity:1;color:#ffe8ba}.tile:hover{opacity:1}.tile:hover img{transform:scale(1.035)}
+footer{font-size:12px;color:var(--muted);margin-top:18px;border-top:1px solid var(--edge);padding-top:12px;gap:12px}footer b{color:#c8d5d5;font-weight:400}.keys{white-space:nowrap}
+@media(min-aspect-ratio:17/10){main{width:min(94vw,139vh,1770px)}figure{max-height:60vh}header{padding:12px 0}nav{margin-bottom:11px}nav button{padding:8px 1px 6px}.row{padding:12px 0}.tile{aspect-ratio:4.6}}
+@media(max-width:1100px){.row{align-items:start}.more{padding-top:5px}.title{gap:7px 14px}#caption{flex-basis:100%}h2{font-size:21px}.keys{display:none}}
+@media(max-width:730px){main{width:100%;padding:0 15px 24px}.brand{gap:7px}.brand img{width:29px;height:29px}h1{font-size:18px;letter-spacing:.035em}.home{font-size:12px;padding:6px 10px;gap:4px}.home svg{width:14px}header{padding:16px 0;gap:8px}nav{font-size:13px;gap:10px;justify-content:space-between;margin-bottom:12px}.note{display:none}figure{width:100vw;margin-left:-15px;border-radius:0;max-height:none}.arr{width:30px;height:30px}.arr svg{width:16px}#prev{left:6px}#next{right:6px}.zoom{width:25px;height:25px;right:6px;bottom:6px}.row{display:block;padding:16px 0}.more{padding-top:7px}.tile{aspect-ratio:2}.tile span{font-size:12px;padding:14px 8px 5px}#rail{grid-template-columns:repeat(2,1fr);gap:11px}#caption{font-size:13px}footer{display:block;margin-top:16px}figure:fullscreen{margin:0}}
+@media(max-width:370px){h1{font-size:16px}.home{padding:5px 8px}nav{font-size:12px}.brand img{width:24px}.home svg{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand"><img src="../crest.svg" alt=""><h1>史莱克城 <span>· 建筑影册</span></h1></div>
+<a class="home" href="../index.html"><svg viewBox="0 0 20 20"><path d="M17 10H3m6-6-6 6 6 6"/></svg>回到三维漫游</a></header>
+<nav id="tabs" aria-label="选择地标"><span class="note">Blender 阶段试拍</span></nav>
+<figure id="stage">
+<img id="hero" src="C07.webp" alt="海神岛的黄金古树" fetchpriority="high" draggable="false">
+<button class="arr" id="prev" aria-label="上一张"><svg viewBox="0 0 20 20"><path d="m13 3-7 7 7 7"/></svg></button>
+<button class="arr" id="next" aria-label="下一张"><svg viewBox="0 0 20 20"><path d="m7 3 7 7-7 7"/></svg></button>
+<button class="zoom" id="zoom" aria-label="切换全屏"><svg viewBox="0 0 20 20"><path d="M2 7V2h5m6 0h5v5m0 6v5h-5m-6 0H2v-5"/></svg></button>
+</figure>
+<section class="row" aria-live="polite"><div class="title"><span class="count" id="count"></span><h2 id="title">黄金古树</h2><p id="caption"></p></div><div class="more"><span id="code"></span><a id="raw" href="C07.webp" target="_blank" rel="noopener">查看大图 ↗</a></div></section>
+<div id="rail" aria-label="同组镜头"></div>
+<footer><span><b>Blender 阶段试拍</b>　画面来自建模工程，部分地标为独立试景。网页漫游的实时画面与试拍图会有差异。</span><span class="keys">← → 切换镜头　·　F 全屏</span></footer>
+</main>
+<script>
+'use strict'
+const groups=['海神岛','学院西门','传灵塔','锻造师协会']
+const photos=[
+ ['C07','黄金古树','从海神湖南岸望去，层层金叶之下，露出海神阁的飞檐。'],
+ ['J06','树下云台','从山径望向主阁，老树的板根在两翼展开。'],
+ ['C03','海神阁','沿白石台阶走近，抬头可见行草题匾与檐下木作。'],
+ ['H01','重檐之上','俯瞰海神阁，主殿、两翼、侧亭顺山势错开。'],
+ ['A01','学院西门','三座门洞托起重楼，金色校名嵌在正中。'],
+ ['WG2','盘龙柱','从侧面看石柱上交错的龙身和门前的光影。'],
+ ['WG3','朱廊窗棂','镜头升至楼廊，红柱间的格扇沿着檐下排开。'],
+ ['WG5','铜环叩门','靠近朱门，兽面铺首衔着铜环，门钉沿铁带排开。'],
+ ['SP1','传灵塔','银色外骨架向两侧展开，拱券层层引向入口。'],
+ ['SP2','穹顶之下','跨过金属大门，仰望拱廊上方的玻璃穹顶。'],
+ ['U01','城西天际线','沿高架线路远望，传灵塔的弧形塔身从广场升起。'],
+ ['SP8','塔冠','塔冠独立试景，向内收束的银色弧肋环抱核心。'],
+ ['F01','锻造师协会','沿街的石材立面与铜色招牌，标出协会入口。'],
+ ['F02','锻造委托','走到接待台前，看看木饰面、金属收边与灯光。'],
+ ['FO4','锻造工场','重型锻压设备居中，两侧钢梁撑起工场屋架。'],
+ ['FO2','工场外观','独立建筑试景，弧形屋架、烟囱与砖墙围合锻造车间。']
+]
+const $=id=>document.getElementById(id),hero=$('hero'),stage=$('stage'),rail=$('rail')
+const pad=x=>String(x).padStart(2,'0')
+let current=0,active=-1
+const tabs=groups.map((name,i)=>{const b=document.createElement('button');b.textContent=name;b.onclick=()=>show(i*4);$('tabs').insertBefore(b,$('tabs').lastElementChild);return b})
+function show(n){
+ current=(n+photos.length)%photos.length
+ const group=Math.floor(current/4),[key,title,text]=photos[current]
+ if(active!==group){
+  active=group;rail.replaceChildren()
+  tabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===group)))
+  photos.slice(group*4,group*4+4).forEach(([id,label],offset)=>{
+   const b=document.createElement('button'),pic=new Image(),t=document.createElement('span')
+   b.className='tile';b.onclick=()=>show(group*4+offset)
+   pic.src=id+'.webp';pic.alt='';t.textContent=label;b.append(pic,t);rail.append(b)
+  })
+ }
+ Array.from(rail.children).forEach((b,i)=>b.setAttribute('aria-current',String(i===current%4)))
+ hero.src=key+'.webp';hero.alt=groups[group]+' · '+title
+ $('count').innerHTML=pad(current+1)+' <small>/ '+pad(photos.length)+'</small>'
+ $('title').textContent=title;$('caption').textContent=text;$('code').textContent='机位 '+key
+ $('raw').href=key+'.webp'
+ if(location.hash!=='#'+key){try{history.replaceState(null,'','#'+key)}catch{}}
+}
+function openHash(){const idx=photos.findIndex(row=>row[0]===location.hash.slice(1).toUpperCase());show(idx<0?0:idx)}
+$('prev').onclick=()=>show(current-1);$('next').onclick=()=>show(current+1)
+async function zoom(){
+ try{if(document.fullscreenElement)await document.exitFullscreen();else await stage.requestFullscreen()}
+ catch{window.open(hero.src,'_blank','noopener')}
+}
+$('zoom').onclick=zoom
+let startX,startY,lastSwipe=0
+hero.addEventListener('touchstart',e=>{startX=e.touches[0].clientX;startY=e.touches[0].clientY},{passive:true})
+hero.addEventListener('touchend',e=>{if(e.touches.length||!e.changedTouches.length)return
+ const dx=e.changedTouches[0].clientX-startX,dy=e.changedTouches[0].clientY-startY
+ if(Math.abs(dx)>42&&Math.abs(dx)>Math.abs(dy)*1.5){lastSwipe=Date.now();show(current+(dx<0?1:-1))}},{passive:true})
+hero.onclick=()=>{if(Date.now()-lastSwipe>370)zoom()}
+window.onkeydown=e=>{if(e.ctrlKey||e.metaKey||e.altKey)return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current+(e.key==='ArrowLeft'?-1:1))}
+ else if(e.code==='KeyF')zoom()
+}
+window.addEventListener('hashchange',openHash);openHash()
+</script></body></html>
